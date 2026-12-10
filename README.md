@@ -46,27 +46,27 @@ The Ibex processor was implemented through the following stages:
 
 ### 1. Floorplanning
 
-![Ibex Floorplan](screenshots/ibex_floorplan.png)
+![Ibex Floorplan](ibex_screenshots/ibex_floorplan.png)
 
 ### 2. Global Placement
 
-![Ibex Global Placement](screenshots/ibex_3_3_placement.png)
+![Ibex Global Placement](ibex_screenshots/ibex_3_3_placement.png)
 
 ### 3. Detailed Placement
 
-![Ibex Detailed Placement](screenshots/ibex_3_5_placement.png)
+![Ibex Detailed Placement](ibex_screenshots/ibex_3_5_placement.png)
 
 ### 4. Clock Tree Synthesis
 
-![Ibex Clock Tree Synthesis](screenshots/ibex_cts.png)
+![Ibex Clock Tree Synthesis](ibex_screenshots/ibex_cts.png)
 
 ### 5. Global Routing
 
-![Ibex Global Routing](screenshots/ibex_5_1_grt.png)
+![Ibex Global Routing](ibex_screenshots/ibex_5_1_grt.png)
 
 ### 6. Final Layout
 
-![Ibex Final Layout](screenshots/ibex_final.png)
+![Ibex Final Layout](ibex_screenshots/ibex_final.png)
 
 ---
 
