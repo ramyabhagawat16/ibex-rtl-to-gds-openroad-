@@ -1,0 +1,12 @@
+# Intermediate OpenROAD databases
+*.odb
+
+# Temporary files
+*.tmp
+*~
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
